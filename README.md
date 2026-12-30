@@ -1,5 +1,7 @@
 # ANKA 3D baskı maketi
 
+> **Baskı öncesi** · [Güncel parça ayarları ve 3MF dosyaları](BASKI.md). Aşağıdaki yön, destek veya kenarlık önerileri farklıysa güncel tabloyu kullanın.
+
 TUSAŞ ANKA-S insansız hava aracının 1:100 ölçekli durağan sergi maketi. Resmî ürün değildir, hobi amaçlı çizilmiştir. Yalnız dış görünüşü gösterir. Henüz basılıp denenmedi.
 
 Boyama ve numara, Wikimedia Commons'taki uçuş fotoğrafındaki 016 numaralı uçağa göredir. Askılar boştur.
