@@ -46,7 +46,7 @@ Parts are already in print orientation inside the STL files; do not rotate them.
 
 ## Printing
 
-- FDM, 0.4 mm nozzle, 0.12 mm layers, 3 walls, 15% infill, no supports.
+- FDM, 0.4 mm nozzle, 0.12 mm layers, 3 walls, 15% infill, supports on only for `9_tekerler`, off for all other parts ([BASKI.md](BASKI.md)).
 - The wing is 175 x 15.5 mm. Laid straight on a 180 mm bed it leaves 2.5 mm at the edges. Rotate it 45 degrees in the slicer: it then takes 128 x 128 mm, leaving 26 mm on each side for a brim.
 - The propeller, pylons, wheels, keys and main gear are small; use a brim (3-5 mm).
 - Keep thin wall detection on: panel lines are 0.4 mm, blades and antennas 1-1.3 mm.
@@ -157,7 +157,7 @@ Parçalar STL içinde baskı yönünde durur, döndürmeyin. Askı, teker ve kam
 
 ## Baskı
 
-- FDM, 0,4 mm nozül, 0,12 mm katman, 3 duvar, %15 dolgu, destek yok.
+- FDM, 0,4 mm nozül, 0,12 mm katman, 3 duvar, %15 dolgu, destek yalnız `9_tekerler` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)).
 - Kanat 175 x 15,5 mm. 180 mm tablaya düz koyunca kenarda 2,5 mm kalır. Dilimleyicide 45 derece çevirin: 128 x 128 mm yer kaplar, her yanda 26 mm etek (brim) payı kalır.
 - Pervane, askı, teker, kama ve ana takım küçüktür, etek kullanın (brim 3-5 mm).
 - İnce duvar algılama açık olsun: panel çizgileri 0,4 mm, pala ve antenler 1-1,3 mm.
