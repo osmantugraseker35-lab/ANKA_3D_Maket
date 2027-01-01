@@ -112,6 +112,10 @@ The photos were used for reference only and are not in the folder.
 - https://commons.wikimedia.org/wiki/File:FRBR_160716_TAI_ANKA_01.jpg
 - https://commons.wikimedia.org/wiki/File:TAI_Anka_Teknofest2021_(1).jpg and (3)
 
+## Credits
+
+Made by [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) and [Slimoo-Official](https://github.com/Slimoo-Official).
+
 ## License
 
 Code is MIT (LICENSE), models and images are CC BY 4.0 (LICENSE-MODELS).
@@ -222,6 +226,10 @@ Fotoğraflar yalnız bakmak için kullanıldı, klasörde yok.
 - https://commons.wikimedia.org/wiki/File:TAI_ANKA-B.jpg
 - https://commons.wikimedia.org/wiki/File:FRBR_160716_TAI_ANKA_01.jpg
 - https://commons.wikimedia.org/wiki/File:TAI_Anka_Teknofest2021_(1).jpg ve (3)
+
+## Emeği geçenler
+
+Yapanlar: [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) ve [Slimoo-Official](https://github.com/Slimoo-Official).
 
 ## Lisans
 
